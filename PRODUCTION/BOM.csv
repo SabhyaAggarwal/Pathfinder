@@ -1,0 +1,9 @@
+Reference,Qty,Price in INR,Price in USD,Item Link,Description
+D3,1,₹5.00,$0.05,https://techtonics.in/product/5mm-round-red-led-2pin-pack-of-5/,5mm Round Red LED 2Pin (Pack of 5)
+D2,1,₹5.00,$0.05,https://techtonics.in/product/5mm-round-green-led-2-pin/,5mm Round Green LED 2Pin (Pack of 5)
+D1,1,₹5.00,$0.05,https://techtonics.in/product/5mm-round-blue-led-2-pin/,5mm Round Blue LED 2Pin (Pack of 5)
+D4,1,₹14.00,$0.15,https://rees52.com/products/rgb-led-5mm-4-pin-common-cathode-cc-multicolor-tri-color-led?variant=43607733731495&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic,RGB LED 5MM 4 Pin Common Cathode (CC) Multicolor Tri-Color LED For Arduino & DIY Electronics Projects - RS5549
+"R1,R4",2,₹10.00,$0.10,https://rees52.com/products/220-ohm-resistor-220-ohm-resistance-1-4w-power-rating-5-tolerance-carbon-film-resistor-rs733?variant=44509506306215&country=IN&currency=INR&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic,"220 Ohm Resistor, 220 Ohm Resistance 1/4W Power Rating 5% Tolerance Carbon Film Resistor - RS733"
+"R2,R3,R5,R6",4,₹8.00,$0.08,https://rees52.com/products/100-ohm-resistor-rs734?_pos=5&_sid=52623bd1b&_ss=r,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+"SW1,SW2,SW3",3,₹78.00,$0.82,https://rajivelectronics.com/product/cherry-mx-black-switch,Cherry MX Black Switch
+U1,1,₹549.00,$5.75,https://thinkrobotics.com/products/seeed-studio-xiao-rp2040,New_XIAO_Series_Footprints:XIAO-RP2040-DIP
